@@ -1,0 +1,19 @@
+# Large datasets
+online_retail_clean.csv
+online_retailI.csv
+fact_transactions.csv
+
+# If these files are inside folders
+**/online_retail_clean.csv
+**/online_retailI.csv
+**/fact_transactions.csv
+
+# Ignore any .csv file under rawdata or cleaned data
+rawdata/*.csv
+cleaned data/*.csv
+
+# Or more strictly (if you want to be sure)
+pandas/rawdata/*.csv
+pandas/cleaned data/*.csv
+pandas/power_bi_data/*.csv
+pandas/power_bi_data/**

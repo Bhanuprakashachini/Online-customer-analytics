@@ -1,6 +1,6 @@
 # Online Retail II — Customer Analytics Pipeline
 
-An end-to-end analytics project on the [UCI Online Retail II dataset](https://archive.ics.uci.edu/dataset/502/online-retail-ii) covering Dec 2009–Dec 2011. Built a full data cleaning pipeline, RFM segmentation, cohort retention analysis, MRR decomposition, and an interactive Power BI executive dashboard.
+An end-to-end analytics project on the [UCI Online Retail II dataset] covering Dec 2009–Dec 2011. Built a full data cleaning pipeline, RFM segmentation, cohort retention analysis, MRR decomposition, and an interactive Power BI executive dashboard.
 
 ---
 
